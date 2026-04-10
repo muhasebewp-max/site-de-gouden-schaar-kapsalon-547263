@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>De Gouden Schaar Kapsalon - Premium Kapsalon</title>
+    <meta name="description" content="De Gouden Schaar Kapsalon - Professionele kapper in Amsterdam">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- AOS CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+    <style>
+        :root {
+            --primary: #c9a961;
+            --secondary: #1a1a1a;
+            --accent: #f5f0e8;
+            --text-dark: #1a1a1a;
+            --text-light: #ffffff;
+            --bg-light: #f8f9fa;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Playfair Display', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            overflow-x: hidden;
+        }
+
+        
+    /* Hero Section */
+    .hero {
+        position: relative;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        overflow: hidden;
+    }
+
+    .hero-video-container {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 0;
+    }
+
+    .hero-video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .hero-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(135deg, rgba(26,26,26,0.8) 0%, rgba(26,26,26,0.4) 100%);
+    }
+
+    .hero-content {
+        position: relative;
+        z-index: 2;
+        color: white;
+        padding: 2rem;
+    }
+
+    .hero-title {
+        font-size: clamp(3rem, 8vw, 6rem);
+        font-weight: 700;
+        margin-bottom: 1rem;
+        letter-spacing: -2px;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+
+    .hero-subtitle {
+        font-size: clamp(1.2rem, 3vw, 1.8rem);
+        font-weight: 300;
+        margin-bottom: 0.5rem;
+        opacity: 0.9;
+    }
+
+    .hero-tagline {
+        font-size: 1.1rem;
+        opacity: 0.7;
+        margin-bottom: 2.5rem;
+        font-style: italic;
+    }
+
+    .hero-buttons {
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .btn-primary {
+        display: inline-block;
+        padding: 1rem 2.5rem;
+        background: #c9a961;
+        color: white;
+        text-decoration: none;
+        border-radius: 50px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        border: 2px solid #c9a961;
+    }
+
+    .btn-primary:hover {
+        background: transparent;
+        color: white;
+        transform: translateY(-3px);
+        box-shadow: 0 10px 30px rgba(201,169,97,0.3);
+    }
+
+    .btn-secondary {
+        display: inline-block;
+        padding: 1rem 2.5rem;
+        background: transparent;
+        color: white;
+        text-decoration: none;
+        border-radius: 50px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        border: 2px solid rgba(255,255,255,0.5);
+    }
+
+    .btn-secondary:hover {
+        background: white;
+        color: #1a1a1a;
+        transform: translateY(-3px);
+    }
+
+    .scroll-indicator {
+        position: absolute;
+        bottom: 2rem;
+        left: 50%;
+        transform: translateX(-50%);
+        color: white;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+        opacity: 0.7;
+    }
+
+    .scroll-indicator span {
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+    }
+
+    .mouse {
+        width: 25px;
+        height: 40px;
+        border: 2px solid white;
+        border-radius: 15px;
+        position: relative;
+    }
+
+    .mouse::before {
+        content: '';
+        position: absolute;
+        top: 8px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 4px;
+        height: 8px;
+        background: white;
+        border-radius: 2px;
+        animation: scroll 1.5s infinite;
+    }
+
+    @keyframes scroll {
+        0% { opacity: 1; transform: translateX(-50%) translateY(0); }
+        100% { opacity: 0; transform: translateX(-50%) translateY(15px); }
+    }
+
+    /* Container */
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 2rem;
+    }
+
+    /* About Section */
+    .about {
+        padding: 8rem 2rem;
+        background: #f5f0e8;
+    }
+
+    .about-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 5rem;
+        align-items: center;
+    }
+
+    @media (max-width: 768px) {
+        .about-grid {
+            grid-template-columns: 1fr;
+            gap: 3rem;
+        }
+    }
+
+    .about-image-wrapper {
+        position: relative;
+    }
+
+    .about-image img {
+        width: 100%;
+        border-radius: 20px;
+        box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+    }
+
+    .about-image-accent {
+        position: absolute;
+        bottom: -30px;
+        right: -30px;
+        width: 200px;
+        height: 200px;
+        background: #c9a961;
+        border-radius: 20px;
+        z-index: -1;
+    }
+
+    @media (max-width: 768px) {
+        .about-image-accent {
+            display: none;
+        }
+    }
+
+    .section-label {
+        display: inline-block;
+        color: #c9a961;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        font-size: 0.85rem;
+        margin-bottom: 1rem;
+    }
+
+    .about-content h2 {
+        font-size: 2.5rem;
+        margin-bottom: 1.5rem;
+        color: #1a1a1a;
+    }
+
+    .about-content p {
+        margin-bottom: 1rem;
+        color: #555;
+        line-height: 1.8;
+    }
+
+    .about-features {
+        display: flex;
+        gap: 2rem;
+        margin-top: 2rem;
+        flex-wrap: wrap;
+    }
+
+    .feature-item {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-weight: 500;
+    }
+
+    .feature-icon {
+        font-size: 1.5rem;
+    }
+
+    /* Services Section */
+    .services {
+        padding: 8rem 2rem;
+        background: white;
+    }
+
+    .section-header {
+        text-align: center;
+        margin-bottom: 4rem;
+    }
+
+    .section-header h2 {
+        font-size: 2.5rem;
+        margin: 1rem 0;
+        color: #1a1a1a;
+    }
+
+    .section-header p {
+        color: #777;
+        font-size: 1.1rem;
+    }
+
+    .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 2rem;
+    }
+
+    .service-card {
+        background: #f5f0e8;
+        padding: 2.5rem;
+        border-radius: 20px;
+        text-align: center;
+        transition: transform 0.3s, box-shadow 0.3s;
+        position: relative;
+    }
+
+    .service-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    }
+
+    .service-card.featured {
+        background: #1a1a1a;
+        color: white;
+        transform: scale(1.05);
+    }
+
+    .service-card.featured:hover {
+        transform: scale(1.05) translateY(-10px);
+    }
+
+    .service-badge {
+        position: absolute;
+        top: -10px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: #c9a961;
+        color: white;
+        padding: 0.3rem 1rem;
+        border-radius: 20px;
+        font-size: 0.8rem;
+        font-weight: 600;
+    }
+
+    .service-icon {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+    }
+
+    .service-card h3 {
+        font-size: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .service-list {
+        list-style: none;
+        text-align: left;
+    }
+
+    .service-list li {
+        display: flex;
+        justify-content: space-between;
+        padding: 0.8rem 0;
+        border-bottom: 1px solid rgba(0,0,0,0.1);
+    }
+
+    .service-card.featured .service-list li {
+        border-bottom-color: rgba(255,255,255,0.1);
+    }
+
+    .service-list span {
+        font-weight: 600;
+        color: #c9a961;
+    }
+
+    /* Gallery Section */
+    .gallery {
+        padding: 8rem 2rem;
+        background: #f5f0e8;
+    }
+
+    .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 1.5rem;
+    }
+
+    .gallery-item {
+        position: relative;
+        border-radius: 15px;
+        overflow: hidden;
+        aspect-ratio: 1;
+        cursor: pointer;
+    }
+
+    .gallery-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+    }
+
+    .gallery-item:hover img {
+        transform: scale(1.1);
+    }
+
+    .gallery-overlay {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        padding: 1.5rem;
+        background: linear-gradient(transparent, rgba(0,0,0,0.8));
+        color: white;
+        transform: translateY(100%);
+        transition: transform 0.3s ease;
+    }
+
+    .gallery-item:hover .gallery-overlay {
+        transform: translateY(0);
+    }
+
+    .gallery-overlay span {
+        font-weight: 600;
+    }
+
+    /* Testimonials */
+    .testimonials {
+        padding: 8rem 2rem;
+        background: white;
+    }
+
+    .testimonials-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+    }
+
+    .testimonial-card {
+        background: #f5f0e8;
+        padding: 2.5rem;
+        border-radius: 20px;
+        text-align: center;
+    }
+
+    .stars {
+        color: #c9a961;
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .testimonial-card p {
+        font-style: italic;
+        margin-bottom: 1.5rem;
+        color: #555;
+        font-size: 1.1rem;
+        line-height: 1.7;
+    }
+
+    .testimonial-card cite {
+        font-weight: 600;
+        color: #1a1a1a;
+        font-style: normal;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .hero-title {
+            font-size: 3rem;
+        }
+
+        .section-header h2 {
+            font-size: 2rem;
+        }
+
+        .about-content h2,
+        .services h2 {
+            font-size: 2rem;
+        }
+
+        .about-image-accent {
+            display: none;
+        }
+
+        .service-card.featured {
+            transform: none;
+        }
+
+        .service-card.featured:hover {
+            transform: translateY(-10px);
+        }
+    }
+
+    </style>
+</head>
+<body>
+    
+    
+    <nav class="navbar" data-aos="fade-down">
+        <div class="nav-container">
+            <a href="#" class="logo">De Gouden Schaar Kapsalon</a>
+            <button class="mobile-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#over-ons">Over Ons</a></li>
+                <li><a href="#diensten">Diensten</a></li>
+                <li><a href="#galerij">Galerij</a></li>
+                <li><a href="#contact" class="nav-cta">Afspraak Maken</a></li>
+            </ul>
+        </div>
+    </nav>
+    <style>
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #c9a961;
+            text-decoration: none;
+        }
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+        .nav-menu a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        .nav-menu a:hover {
+            color: #c9a961;
+        }
+        .nav-cta {
+            background: #c9a961;
+            color: white !important;
+            padding: 0.5rem 1.5rem;
+            border-radius: 25px;
+        }
+        .mobile-toggle {
+            display: none;
+            flex-direction: column;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0.5rem;
+        }
+        .mobile-toggle span {
+            width: 25px;
+            height: 2px;
+            background: #333;
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+        @media (max-width: 768px) {
+            .mobile-toggle { display: flex; }
+            .nav-menu {
+                position: fixed;
+                left: -100%;
+                top: 70px;
+                flex-direction: column;
+                background: white;
+                width: 100%;
+                text-align: center;
+                transition: 0.3s;
+                padding: 2rem 0;
+            }
+            .nav-menu.active { left: 0; }
+        }
+    </style>
+  
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-video-container">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="https://videos.pexels.com/video-files/3998421/3998421-uhd_2560_1440_25fps.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content" data-aos="fade-up">
+            <h1 class="hero-title">De Gouden Schaar Kapsalon</h1>
+            <p class="hero-subtitle">Premium kapsalon in Amsterdam</p>
+            <p class="hero-tagline">Waar stijl en vakmanschap samenkomen</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn-primary">Afspraak Maken</a>
+                <a href="#diensten" class="btn-secondary">Onze Diensten</a>
+            </div>
+        </div>
+        <div class="scroll-indicator" data-aos="fade-up" data-aos-delay="500">
+            <span>Scroll naar beneden</span>
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="over-ons" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image" data-aos="fade-right">
+                    <div class="about-image-wrapper">
+                        <img src="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Kapsalon interieur">
+                        <div class="about-image-accent"></div>
+                    </div>
+                </div>
+                <div class="about-content" data-aos="fade-left">
+                    <span class="section-label">Over Ons</span>
+                    <h2>Jouw haar, onze passie</h2>
+                    <p>Bij De Gouden Schaar Kapsalon geloven we dat een goed kapsel meer is dan alleen een knipbeurt. Het is een ervaring, een moment voor jezelf, een boost voor je zelfvertrouwen.</p>
+                    <p>Ons team van ervaren stylisten staat klaar om jouw wensen te vertalen naar een kapsel dat perfect bij je past. Met de nieuwste technieken en hoogwaardige producten zorgen we voor een resultaat dat jou laat stralen.</p>
+                    <div class="about-features">
+                        <div class="feature-item" data-aos="fade-up" data-aos-delay="100">
+                            <span class="feature-icon">✂️</span>
+                            <span>15+ jaar ervaring</span>
+                        </div>
+                        <div class="feature-item" data-aos="fade-up" data-aos-delay="200">
+                            <span class="feature-icon">🏆</span>
+                            <span>Award-winning stylists</span>
+                        </div>
+                        <div class="feature-item" data-aos="fade-up" data-aos-delay="300">
+                            <span class="feature-icon">💎</span>
+                            <span>Premium producten</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="diensten" class="services">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label">Diensten</span>
+                <h2>Wat wij voor jou doen</h2>
+                <p>Van klassieke knipbeurten tot complete makeovers</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon">
+                        <div class="lottie-haircut"></div>
+                    </div>
+                    <h3>Knippen</h3>
+                    <ul class="service-list">
+                        <li>Dames knippen <span>€45</span></li>
+                        <li>Heren knippen <span>€35</span></li>
+                        <li>Kinderen t/m 12 <span>€25</span></li>
+                    </ul>
+                </div>
+                <div class="service-card featured" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-badge">Populair</div>
+                    <div class="service-icon">🎨</div>
+                    <h3>Kleuren</h3>
+                    <ul class="service-list">
+                        <li>Highlights <span>€85</span></li>
+                        <li>Balayage <span>€120</span></li>
+                        <li>Volledige kleuring <span>€95</span></li>
+                    </ul>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon">✨</div>
+                    <h3>Verzorging</h3>
+                    <ul class="service-list">
+                        <li>Wash & blowdry <span>€35</span></li>
+                        <li>Deep treatment <span>€45</span></li>
+                        <li>Keratin treatment <span>€150</span></li>
+                    </ul>
+                </div>
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-icon">💇</div>
+                    <h3>Styling</h3>
+                    <ul class="service-list">
+                        <li>Föhnen <span>€25</span></li>
+                        <li>Opsteekwerk <span>€65</span></li>
+                        <li>Bruidskapsel <span>€150</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before/After Gallery -->
+    <section id="galerij" class="gallery">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label">Galerij</span>
+                <h2>Voor & Na</h2>
+                <p>Bekijk de transformaties van onze klanten</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://images.pexels.com/photos/3065210/pexels-photo-3065210.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Before After 1">
+                    <div class="gallery-overlay">
+                        <span>Balayage</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://images.pexels.com/photos/3065209/pexels-photo-3065209.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Before After 2">
+                    <div class="gallery-overlay">
+                        <span>Pixie Cut</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="https://images.pexels.com/photos/3065211/pexels-photo-3065211.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Before After 3">
+                    <div class="gallery-overlay">
+                        <span>Lang & Golvend</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="https://images.pexels.com/photos/3065208/pexels-photo-3065208.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Before After 4">
+                    <div class="gallery-overlay">
+                        <span>Klassiek Kort</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label">Reviews</span>
+                <h2>Wat klanten zeggen</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stars">★★★★★</div>
+                    <p>"Eindelijk een kapsalon die écht luistert! Mijn haar ziet er fantastisch uit."</p>
+                    <cite>— Sarah M.</cite>
+                </div>
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stars">★★★★★</div>
+                    <p>"De balayage die ze voor me hebben gemaakt is perfect. Ik krijg zoveel complimenten!"</p>
+                    <cite>— Emma L.</cite>
+                </div>
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stars">★★★★★</div>
+                    <p>"Professioneel team, ontspannen sfeer en het resultaat is altijd top."</p>
+                    <cite>— Lisa K.</cite>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section with Booking Form -->
+    
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper" data-aos="fade-up">
+                <div class="contact-info">
+                    <h2>Maak een Afspraak</h2>
+                    <p>Vul het formulier in en we nemen zo snel mogelijk contact met u op.</p>
+                </div>
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('Bedankt! We nemen contact op.');">
+                    <div class="form-group">
+                        <input type="text" placeholder="Uw naam" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="E-mailadres" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Telefoonnummer">
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Bericht" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">Versturen</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <style>
+        .contact-section {
+            padding: 6rem 2rem;
+            background: var(--bg-light);
+        }
+        .contact-wrapper {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+        }
+        .contact-info {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .contact-info h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #c9a961;
+        }
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #c9a961;
+        }
+        .btn-primary {
+            width: 100%;
+            padding: 1rem;
+            background: #c9a961;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+    </style>
+  
+
+    
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>De Gouden Schaar Kapsalon</h3>
+                    <p>Uw professionele partner in Amsterdam</p>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p>📍 Amsterdam, Nederland</p>
+                    <p>📞 <a href="tel:+31000000000">+31 00 000 00 00</a></p>
+                    <p>✉️ <a href="mailto:info@degoudenschaarkapsalon.nl">info@degoudenschaarkapsalon.nl</a></p>
+                </div>
+                <div class="footer-hours">
+                    <h4>Openingstijden</h4>
+                    <p>Ma - Vr: 09:00 - 18:00</p>
+                    <p>Za: 09:00 - 17:00</p>
+                    <p>Zo: Gesloten</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 De Gouden Schaar Kapsalon. Alle rechten voorbehouden.</p>
+            </div>
+        </div>
+    </footer>
+    <style>
+        .footer {
+            background: #1a1a1a;
+            color: white;
+            padding: 4rem 2rem 2rem;
+        }
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        .footer h3, .footer h4 {
+            color: #c9a961;
+            margin-bottom: 1rem;
+        }
+        .footer a {
+            color: white;
+            text-decoration: none;
+        }
+        .footer a:hover {
+            color: #c9a961;
+        }
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 2rem;
+            text-align: center;
+            opacity: 0.7;
+        }
+    </style>
+  
+
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+
+        // Register GSAP ScrollTrigger
+        gsap.registerPlugin(ScrollTrigger);
+
+        
+    // Hero parallax effect
+    window.addEventListener('scroll', () => {
+        const scrolled = window.pageYOffset;
+        const heroVideo = document.querySelector('.hero-video');
+        if (heroVideo) {
+            heroVideo.style.transform = 'translateY(' + scrolled * 0.5 + 'px)';
+        }
+    });
+
+    // Gallery lightbox effect
+    document.querySelectorAll('.gallery-item').forEach(item => {
+        item.addEventListener('click', function() {
+            const img = this.querySelector('img');
+            if (img) {
+                // Simple zoom effect
+                gsap.to(this, {
+                    scale: 1.05,
+                    duration: 0.3,
+                    yoyo: true,
+                    repeat: 1
+                });
+            }
+        });
+    });
+
+    // Mobile menu toggle
+    const mobileToggle = document.querySelector('.mobile-toggle');
+    const navMenu = document.querySelector('.nav-menu');
+
+    if (mobileToggle && navMenu) {
+        mobileToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    }
+
+    // Close mobile menu on link click
+    document.querySelectorAll('.nav-menu a').forEach(link => {
+        link.addEventListener('click', () => {
+            navMenu?.classList.remove('active');
+        });
+    });
+
+    // GSAP ScrollTrigger animations
+    gsap.utils.toArray('.service-card').forEach((card: any, i: number) => {
+        gsap.from(card, {
+            scrollTrigger: {
+                trigger: card,
+                start: 'top 85%',
+            },
+            y: 50,
+            opacity: 0,
+            duration: 0.6,
+            delay: i * 0.1
+        });
+    });
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e: any) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
+
+    </script>
+</body>
+</html>
